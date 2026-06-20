@@ -78,27 +78,8 @@ These relationships enable complete sales analysis from order-level transactions
 
 ---
 
-## 🛠️ SQL Concepts Used
-
-This project demonstrates practical application of:
-
-- SELECT Statements
-- Filtering and Sorting
-- Aggregate Functions
-- GROUP BY
-- ORDER BY
-- INNER JOIN
-- Subqueries
-- Common Table Expressions (CTEs)
-- Window Functions
-- Ranking Functions
-- Revenue Calculations
-- Percentage Analysis
-- Time-Based Analysis
-
----
-
 ## 📊 Business Questions Solved
+
 1. Retrieve the total number of orders placed.
 2. Calculate the total revenue generated from pizza sales.
 3. Identify the highest-priced pizza.
@@ -129,21 +110,6 @@ The project investigates:
 
 ---
 
-## 📚 Skills Demonstrated
-
-- Data Analysis
-- SQL Query Writing
-- Data Aggregation
-- Business Intelligence
-- Revenue Analysis
-- Relational Database Modeling
-- Data Exploration
-- Analytical Problem Solving
-- Window Functions
-- CTEs and Ranking Analysis
-
----
-
 ## 💡 Business Value
 
 This analysis helps stakeholders:
@@ -156,3 +122,21 @@ This analysis helps stakeholders:
 - Make data-driven business decisions.
 
 ---
+
+## 🛠️ SQL Concepts Used
+
+This project demonstrates practical application of:
+
+- SELECT Statements
+- Filtering and Sorting
+- Aggregate Functions
+- GROUP BY
+- ORDER BY
+- INNER JOIN
+- Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions
+- Ranking Functions
+- Revenue Calculations
+- Percentage Analysis
+- Time-Based Analysis
