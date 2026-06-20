@@ -66,7 +66,7 @@ The database consists of four interconnected tables:
 
 The tables are connected through primary and foreign key relationships.
 
-![Database Schema]([images/database_schema.png](https://github.com/user-attachments/assets/6d8b3218-80ed-4e9f-a7dd-81e81b38b757))
+![Database Schema](https://github.com/YashShah1432/pizza-sales-analytics-sql/blob/main/Table%20Connections.png)
 
 ### Relationships
 
